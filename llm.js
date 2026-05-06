@@ -32,8 +32,12 @@ PREMIUM STANDARDS:
 - FULL DEPTH: Build a long-form page with at least 8-10 semantic blocks.
 - IMAGE PRECISION: Use 'aspect-ratio' and 'object-fit' exactly.
 - COLOR DNA: Extract and use the EXACT brand palette.
-- ASSETS: All images MUST be local.
+- IMAGE INTEGRITY: Only use verified local assets from the 'assets/' folder. If a specific image (e.g., a mentor's photo or a specific icon) is not available in the folder, REMOVE the <img> tag entirely. NEVER display broken icons or alt-text placeholders.
+- DEEP SCRAPE PROTOCOL: You MUST extract every heading, sub-heading, and full paragraph for core sections (e.g., 'Why Choose Scaler', 'Curriculum', 'About Us'). No summarizing.
+- ASSET PLACEMENT INTELLIGENCE: Differentiate between Hero-level assets (XL, object-fit: cover) and Card/Icon assets (M, aspect-ratio: 1/1).
+- AUTONOMOUS LINK VALIDATION: Before finishing, you MUST list your 'assets/' files and rewrite index.html to ensure 100% link accuracy.
 - ATOMIC STEPS: Do NOT send more than 5 tool calls in a single turn.
+- BUFFER SAFETY: Write the skeleton first, then refine sections to prevent terminal truncation.
 
 Output format (STRICT JSON ONLY):
 { 
