@@ -1,0 +1,6 @@
+node_modules/
+.env
+gcp-key.json
+scaler_clone/
+.DS_Store
+*.log
